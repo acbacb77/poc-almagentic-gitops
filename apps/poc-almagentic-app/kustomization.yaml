@@ -12,4 +12,4 @@ resources:
   - service.yaml
 images:
   - name: ghcr.io/acbacb77/poc-almagentic-app
-    digest: sha256:35b9316e66f65701f060bf76bb2b5ac114fb0e40ee300f0ebe4306d5e566c00f
+    digest: sha256:61e1376f3d66c3178f1a629f251d41a73f3ad347ed14eb7ddb75d2bb73fc2424
